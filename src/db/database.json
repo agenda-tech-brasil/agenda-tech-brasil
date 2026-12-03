@@ -9706,7 +9706,7 @@
               "tipo": "híbrido"
             },
             {
-              "nome": "Tech Woman",
+              "nome": "Tech Woman (4º Edição Recife)",
               "data": [
                 "14"
               ],
@@ -9715,6 +9715,16 @@
               "uf": "PE",
               "tipo": "presencial",
               "imagem": "https://github.com/user-attachments/assets/d80e251f-24a4-4533-8bea-9f9f700e6eef\""
+            },
+            {
+              "nome": "EmTech Brasil 2026",
+              "data": [
+                "16"
+              ],
+              "url": "https://emtechbrasil.com.br/agenda/",
+              "cidade": "São Paulo",
+              "uf": "SP",
+              "tipo": "presencial"
             },
             {
               "nome": "Cria.Edu",
@@ -9749,6 +9759,16 @@
               "tipo": "presencial"
             },
             {
+              "nome": "GDGirls talks de fim de ano [presencial]",
+              "data": [
+                "28"
+              ],
+              "url": "https://gdg.community.dev/events/details/google-gdg-porto-alegre-presents-gdgirls-talks-de-fim-de-ano-olhar-para-dentro-planejar-2027/",
+              "cidade": "Porto Alegre",
+              "uf": "RS",
+              "tipo": "presencial"
+            },
+            {
               "nome": "GambiConf 2026",
               "data": [
                 "28",
@@ -9775,6 +9795,55 @@
               "cidade": "Porto Alegre",
               "uf": "RS",
               "tipo": "híbrido"
+            },
+            {
+              "nome": "Roda de Conversa Online: Nuvem, Carreira e Certificações AWS",
+              "data": [
+                "12"
+              ],
+              "url": "https://www.meetup.com/aws-sbg-at-fametro-university-center-sede-main-campus/events/317539909/",
+              "cidade": "",
+              "uf": "",
+              "tipo": "online",
+              "imagem": "https://github.com/user-attachments/assets/7cca8c1e-61f6-47e0-90ac-c19a91a895b0\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ano": 2027,
+      "arquivado": false,
+      "meses": [
+        {
+          "mes": "maio",
+          "arquivado": false,
+          "eventos": [
+            {
+              "nome": "Trends São Paulo 2027",
+              "data": [
+                "04"
+              ],
+              "url": "https://agiletrendsbr.com/",
+              "cidade": "São Paulo · Frei Caneca",
+              "uf": "SP",
+              "tipo": "presencial"
+            }
+          ]
+        },
+        {
+          "mes": "agosto",
+          "arquivado": false,
+          "eventos": [
+            {
+              "nome": "Trends Gov 2027",
+              "data": [
+                "30"
+              ],
+              "url": "https://agiletrendsbr.com/",
+              "cidade": "Brasília · Espaço Dois Ipês",
+              "uf": "DF",
+              "tipo": "presencial"
             }
           ]
         }
