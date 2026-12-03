@@ -9808,6 +9808,22 @@
               "tipo": "presencial"
             }
           ]
+        },
+        {
+          "mes": "agosto",
+          "arquivado": false,
+          "eventos": [
+            {
+              "nome": "Trends Gov 2027",
+              "data": [
+                "30"
+              ],
+              "url": "https://agiletrendsbr.com/",
+              "cidade": "Brasília · Espaço Dois Ipês",
+              "uf": "DF",
+              "tipo": "presencial"
+            }
+          ]
         }
       ]
     }
