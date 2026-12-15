@@ -9804,6 +9804,23 @@
       "arquivado": false,
       "meses": [
         {
+          "mes": "janeiro",
+          "arquivado": false,
+          "eventos": [
+            {
+              "nome": "Evento de IA para empresas | Bunker Summit",
+              "data": [
+                "14"
+              ],
+              "url": "https://bunkerconsultancy.com/summit/?utm_source=agendatech&utm_medium=portal&utm_campaign=bks27",
+              "cidade": "São José Dos Pinhais",
+              "uf": "PR",
+              "tipo": "presencial",
+              "imagem": "https://bunkerconsultancy.com/summit/assets/evento-16x9-ingresso.jpg"
+            }
+          ]
+        },
+        {
           "mes": "maio",
           "arquivado": false,
           "eventos": [
