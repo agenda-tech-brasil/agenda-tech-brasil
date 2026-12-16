@@ -9794,6 +9794,16 @@
               "uf": "",
               "tipo": "online",
               "imagem": "https://github.com/user-attachments/assets/7cca8c1e-61f6-47e0-90ac-c19a91a895b0\""
+            },
+            {
+              "nome": "AWS Student Community Day Rio Branco - Acre",
+              "data": [
+                "18"
+              ],
+              "url": "https://www.meetup.com/aws-sbg-at-ufac-federal-university-of-acre/events/317016378/",
+              "cidade": "Rio Branco",
+              "uf": "AC",
+              "tipo": "presencial"
             }
           ]
         }
