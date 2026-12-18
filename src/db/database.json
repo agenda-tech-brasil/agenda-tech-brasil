@@ -9804,6 +9804,25 @@
       "arquivado": false,
       "meses": [
         {
+          "mes": "janeiro",
+          "arquivado": false,
+          "eventos": [
+            {
+              "nome": "Speed Demon II: Golden Gate Grand Prix (hackathon online e gratuito)",
+              "data": [
+                "29",
+                "30",
+                "31"
+              ],
+              "url": "https://speeddemon.dev/2027/br/?utm_source=br-agenda-tech",
+              "cidade": "",
+              "uf": "",
+              "tipo": "online",
+              "imagem": "https://speeddemon.dev/2027/share.jpg"
+            }
+          ]
+        },
+        {
           "mes": "maio",
           "arquivado": false,
           "eventos": [
